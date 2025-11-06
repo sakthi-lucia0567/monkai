@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+.tag-header {
+  transition: background-color 0.18s ease;
+}
+.tag {
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
