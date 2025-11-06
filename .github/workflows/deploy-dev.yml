@@ -2,11 +2,14 @@ name: Deploy to Vercel
 
 on:
   push:
-    branches: [dev]
+    branches:
+      - dev
+    tags:
+      - "v*"
 
 jobs:
-  test-build-deploy:
-    name: Test → Build → Deploy
+  build-deploy:
+    name: Build → Deploy
     runs-on: ubuntu-latest
 
     steps:
